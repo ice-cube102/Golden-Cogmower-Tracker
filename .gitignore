@@ -1,1 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
 
+# PyInstaller
+build/
+dist/
+*.spec
+
+# 가상환경
+venv/
+.venv/
+env/
+
+# 로컬 설정/로그
+*.log
+*_config.json
